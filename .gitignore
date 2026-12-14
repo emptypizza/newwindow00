@@ -151,7 +151,28 @@ vite.config.ts.timestamp-*
 # Turbo Repo (https://turborepo.dev/)
 .turbo
 
-# Nx (https://nx.dev/)
+# nx cache & migrate runs
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Static build & local tooling
+dist/
+.DS_Store
+Thumbs.db
+
+# Guard against accidentally committing raw private/financial source files
+*.xlsx
+*.xls
+*.xlsm
+*.accdb
+*.laccdb
+*.docx
+*.pptx
+*.hwp
+*.m4a
+*.mp3
+*.der
+*.ai
+*.psd
+

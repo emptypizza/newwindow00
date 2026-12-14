@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 570" role="img" aria-labelledby="illus-title illus-desc">
+  <title id="illus-title">새창 · 리싸이클 컴퍼니 · LEEDS 자원순환 및 현장 DX 순환 다이어그램</title>
+  <desc id="illus-desc">입고 계근 현장에서 사진·전자세금계산서 기반 현장 DX와 AI 경매 플랫폼 및 청년 녹색금융으로 순환하는 4단계 벡터 일러스트</desc>
+  <defs>
+    <linearGradient id="bg-card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2efe3"/>
+      <stop offset="100%" stop-color="#e9ecd8"/>
+    </linearGradient>
+    <linearGradient id="track-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94b8a4"/>
+      <stop offset="52%" stop-color="#173f34"/>
+      <stop offset="100%" stop-color="#e89862"/>
+    </linearGradient>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9 z" fill="#173f34"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 8 5 L 1 9 z" fill="#b56736"/>
+    </marker>
+  </defs>
+
+  <!-- Subtle architectural backdrop -->
+  <rect x="18" y="18" width="784" height="534" rx="34" fill="url(#bg-card)" stroke="#d7dbc9" stroke-width="2"/>
+  <g stroke="#dce0cf" stroke-width="1">
+    <line x1="18" y1="148" x2="802" y2="148"/>
+    <line x1="18" y1="286" x2="802" y2="286"/>
+    <line x1="18" y1="424" x2="802" y2="424"/>
+    <line x1="210" y1="18" x2="210" y2="552"/>
+    <line x1="410" y1="18" x2="410" y2="552"/>
+    <line x1="610" y1="18" x2="610" y2="552"/>
+  </g>
+
+  <!-- Continuous closed-loop highway -->
+  <path d="M 110 218 C 110 108, 708 108, 708 228 C 708 358, 560 470, 410 470 C 254 470, 110 388, 110 264"
+        fill="none" stroke="url(#track-grad)" stroke-width="18" stroke-linecap="round" opacity="0.28"/>
+  <path d="M 110 218 C 110 108, 708 108, 708 228 C 708 358, 560 470, 410 470 C 254 470, 110 388, 110 264"
+        fill="none" stroke="#173f34" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round"/>
+
+  <!-- Top flow badge -->
+  <rect x="272" y="88" width="276" height="40" rx="20" fill="#173f34"/>
+  <text x="410" y="113" text-anchor="middle" fill="#e6f0b9" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">FIELD DX → AI MARKET LOOP</text>
+
+  <!-- Node 1: Saechang Weighbridge & Yard (Left) -->
+  <g transform="translate(52, 166)">
+    <rect x="0" y="0" width="222" height="162" rx="22" fill="#fffef9" stroke="#173f34" stroke-width="2.5"/>
+    <rect x="16" y="16" width="66" height="24" rx="12" fill="#e6f0b9"/>
+    <text x="49" y="32" text-anchor="middle" fill="#173f34" font-family="Arial, sans-serif" font-size="11" font-weight="700">01 YARD</text>
+    <text x="94" y="32" fill="#5e7064" font-family="Pretendard, sans-serif" font-size="12" font-weight="700">파주 현장 입고</text>
+
+    <!-- Stylized scrap truck & weighbridge -->
+    <rect x="20" y="116" width="182" height="8" rx="4" fill="#173f34"/>
+    <rect x="30" y="62" width="96" height="46" rx="6" fill="#94b8a4" stroke="#173f34" stroke-width="2"/>
+    <path d="M126 74 h38 l14 16 v18 h-52 z" fill="#e89862" stroke="#173f34" stroke-width="2"/>
+    <rect x="136" y="81" width="22" height="13" rx="3" fill="#fffef9" stroke="#173f34" stroke-width="1.5"/>
+    <circle cx="56" cy="112" r="11" fill="#173f34"/>
+    <circle cx="56" cy="112" r="4" fill="#f8f6ef"/>
+    <circle cx="104" cy="112" r="11" fill="#173f34"/>
+    <circle cx="104" cy="112" r="4" fill="#f8f6ef"/>
+    <circle cx="158" cy="112" r="11" fill="#173f34"/>
+    <circle cx="158" cy="112" r="4" fill="#f8f6ef"/>
+
+    <!-- Formula pill -->
+    <text x="20" y="146" fill="#173f34" font-family="Pretendard, sans-serif" font-size="12" font-weight="700">총량 - 공차 - 감량 = 실수량</text>
+  </g>
+
+  <!-- Node 2: Field DX & Tax Reconciliation (Center Top) -->
+  <g transform="translate(298, 178)">
+    <rect x="0" y="0" width="224" height="174" rx="22" fill="#173f34"/>
+    <rect x="18" y="18" width="76" height="24" rx="12" fill="#e89862"/>
+    <text x="56" y="34" text-anchor="middle" fill="#173f34" font-family="Arial, sans-serif" font-size="11" font-weight="700">02 LEEDS DX</text>
+    <text x="104" y="34" fill="#d4e4d6" font-family="Pretendard, sans-serif" font-size="12" font-weight="600">전산화 · 대사</text>
+
+    <!-- Mobile App & Ledger UI Frame -->
+    <rect x="20" y="54" width="184" height="72" rx="12" fill="#123429" stroke="#4f7463" stroke-width="1.5"/>
+    <rect x="32" y="66" width="52" height="46" rx="8" fill="#e6f0b9"/>
+    <circle cx="58" cy="84" r="9" fill="#173f34"/>
+    <rect x="44" y="98" width="28" height="5" rx="2.5" fill="#173f34"/>
+    <rect x="96" y="68" width="94" height="10" rx="5" fill="#94b8a4"/>
+    <rect x="96" y="86" width="72" height="8" rx="4" fill="#e6f0b9"/>
+    <rect x="96" y="102" width="84" height="8" rx="4" fill="#e89862"/>
+
+    <text x="20" y="148" fill="#e6f0b9" font-family="Arial, sans-serif" font-size="16" font-weight="800">38,192,900 KRW</text>
+    <text x="20" y="164" fill="#b7ceb9" font-family="Pretendard, sans-serif" font-size="11">고철 + 운임 = 전자세금계산서 1원 일치</text>
+  </g>
+
+  <!-- Node 3: RecycleMarket AI & Youth Policy Finance (Right) -->
+  <g transform="translate(546, 166)">
+    <rect x="0" y="0" width="222" height="162" rx="22" fill="#fffef9" stroke="#1d3967" stroke-width="2.5"/>
+    <rect x="16" y="16" width="88" height="24" rx="12" fill="#1d3967"/>
+    <text x="60" y="32" text-anchor="middle" fill="#fffef9" font-family="Arial, sans-serif" font-size="11" font-weight="700">03 AI &amp; FUND</text>
+    <text x="112" y="32" fill="#1d3967" font-family="Pretendard, sans-serif" font-size="12" font-weight="700">플랫폼 · 융자</text>
+
+    <!-- Data bars & rising curve -->
+    <rect x="22" y="92" width="22" height="32" rx="5" fill="#94b8a4"/>
+    <rect x="52" y="76" width="22" height="48" rx="5" fill="#e6f0b9" stroke="#173f34" stroke-width="1.5"/>
+    <rect x="82" y="60" width="22" height="64" rx="5" fill="#e89862"/>
+    <rect x="116" y="58" width="84" height="66" rx="12" fill="#f1f4ea" stroke="#d5ddcc" stroke-width="1.5"/>
+    <text x="158" y="80" text-anchor="middle" fill="#173f34" font-family="Pretendard, sans-serif" font-size="11" font-weight="700">R&amp;D 5,200만</text>
+    <text x="158" y="98" text-anchor="middle" fill="#1d3967" font-family="Pretendard, sans-serif" font-size="11" font-weight="700">청년·녹색자금</text>
+    <text x="158" y="115" text-anchor="middle" fill="#65736a" font-family="Arial, sans-serif" font-size="10">~2027.05.11</text>
+
+    <text x="22" y="146" fill="#1d3967" font-family="Pretendard, sans-serif" font-size="12" font-weight="700">리사이클마켓 v1 · 벤처 나목형</text>
+  </g>
+
+  <!-- Connectors between main nodes -->
+  <path d="M 276 248 L 294 248" stroke="#173f34" stroke-width="2.5" marker-end="url(#arrow-ink)"/>
+  <path d="M 524 248 L 542 248" stroke="#173f34" stroke-width="2.5" marker-end="url(#arrow-ink)"/>
+
+  <!-- Node 4: Bottom Hub - Saechang New Window Governance & Margin -->
+  <g transform="translate(186, 392)">
+    <rect x="0" y="0" width="448" height="120" rx="24" fill="#e6f0b9" stroke="#173f34" stroke-width="2.5"/>
+    <text x="26" y="34" fill="#173f34" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">04 NEW WINDOW · 2026 PIVOT &amp; DIRECT MARKETING</text>
+    <text x="26" y="64" fill="#173f34" font-family="Pretendard, sans-serif" font-size="20" font-weight="800">직유입 마케팅 + 현장 앱 + 청년대표 R&amp;D 통합</text>
+    <g transform="translate(26, 78)">
+      <rect x="0" y="0" width="128" height="26" rx="13" fill="#173f34"/>
+      <text x="64" y="17" text-anchor="middle" fill="#fffef9" font-family="Pretendard, sans-serif" font-size="11" font-weight="700">판관비 6.02억 레버</text>
+      <rect x="138" y="0" width="134" height="26" rx="13" fill="#fffef9" stroke="#173f34" stroke-width="1.5"/>
+      <text x="205" y="17" text-anchor="middle" fill="#173f34" font-family="Pretendard, sans-serif" font-size="11" font-weight="700">ECount × CRM 분리</text>
+      <rect x="282" y="0" width="114" height="26" rx="13" fill="#e89862"/>
+      <text x="339" y="17" text-anchor="middle" fill="#173f34" font-family="Pretendard, sans-serif" font-size="11" font-weight="700">96년생 7년 골든</text>
+    </g>
+  </g>
+
+  <!-- Return arrows completing loop -->
+  <path d="M 656 330 C 656 392, 646 436, 638 446" fill="none" stroke="#b56736" stroke-width="2.5" stroke-dasharray="5 5" marker-end="url(#arrow-orange)"/>
+  <path d="M 182 446 C 142 436, 128 394, 128 334" fill="none" stroke="#173f34" stroke-width="2.5" stroke-dasharray="5 5" marker-end="url(#arrow-ink)"/>
+</svg>
